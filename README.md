@@ -21,74 +21,80 @@ Both accounts are mine.
 
 ## Selected projects on SourceForge  
 
-[### EasyOS REPAIR Center
-A central entry point for EasyOS repair utilities.
+PP4MNK – Software Projects & Downloads
+He revisado directamente tu perfil oficial de SourceForge para corregir el catálogo anterior, respetando los nombres oficiales de los proyectos y sus enlaces correspondientes.
 
-[Project and downloads](https://sourceforge.net/projects/easyos-repair-center/)
+La página consultada muestra 17 proyectos en el apartado Projects, que he organizado por categorías para facilitar su consulta. 
+sourceforge.net
 
-### EasyOS Universal Installer SATA W10
-My EasyOS installer project, listed on SourceForge as
-“EasyOS Universal Installer SATA W10”.
+1. Distribuciones GNU/Linux
+Proyecto	Descripción	Enlace
+F96CE_XFCE_FUSILLI	Distribución basada en Puppy Linux F96CE, con escritorio XFCE, Fusilli, efectos gráficos y numerosas utilidades.	Descargas
+BookWorm_XFCE_FUSILLI	Adaptación de Puppy Linux Bookworm con escritorio XFCE y gestor de ventanas Fusilli.	Descargas
+DevuanPup_XFCE_FUSILLI	Distribución basada en DevuanPup, con XFCE y Fusilli, que permite cambiar de gestor de ventanas.	Descargas
+DarkPuppy	Distribución Puppy Linux personalizada con estética oscura y aplicaciones preinstaladas.	Descargas
 
-[Project and files](https://sourceforge.net/projects/easyosuniversalinstaller/)
+2. Herramientas para EasyOS
+Proyecto	Descripción	Enlace
+EasyOS For Normal People	Iniciativa para acercar EasyOS a usuarios sin conocimientos técnicos avanzados.	Descargas
+EasyOS Universal Installer SATA W10	Herramientas destinadas a facilitar la instalación de EasyOS en ordenadores con Windows 10 y unidades SATA.	Descargas
+EasyOS_REPAIR_center	Centro unificado de utilidades para la reparación y mantenimiento de EasyOS.	Descargas
+EASYCLONE PROGRESS	Mejora de la información visual durante las operaciones de clonación.	Descargas
 
-### EASYCLONE PROGRESS
-My project published under the name “EASYCLONE PROGRESS”.
+3. Rendimiento y optimización
+Proyecto	Descripción	Enlace
+Benchmark for EasyOS / Puppy	Pruebas de rendimiento de CPU, memoria RAM y sistema de archivos.	Descargas
+PP4MNK_EasyOS 2026_Optimization	Conjunto de optimizaciones orientadas al rendimiento de EasyOS.	Descargas
+pp4mnk-diskmark-easyos	Herramienta de evaluación del rendimiento de discos inspirada en CrystalDiskMark.	Descargas
+firefox-preload	Utilidad de precarga de Firefox para reducir los tiempos de apertura del navegador.	Descargas
 
-[Project and downloads](https://sourceforge.net/projects/easyclone-progress/)
+4. Internet y conectividad
+Proyecto	Descripción	Enlace
+pp4mnk-dns-rotator	Herramienta para gestionar y alternar servidores DNS en EasyOS.	Descargas
+slimjet-49.0.2.0-portable-linux-x86_64	Versión portable de Slimjet 49.0.2.0 para Linux de 64 bits.	Descargas
 
-### pp4mnk DiskMark EasyOS
-A disk benchmarking tool for EasyOS, inspired by CrystalDiskMark.
+5. Escritorio y multimedia
+Proyecto	Descripción	Enlace
+jwm-autorise	Añade la elevación automática de ventanas al escritorio JWM de EasyOS.	Descargas
+pp4mnk_ffmpeg	Interfaz gráfica ligera basada en GTK/YAD para utilizar FFmpeg sin depender exclusivamente de la terminal.	Descargas
 
-[Project and downloads](https://sourceforge.net/projects/pp4mnk-diskmark-easyos/)
+6. Educación y gestión
+Proyecto	Descripción	Enlace
+pp4mnk VITARAGON	Proyecto de gestión de centros educativos orientado a Educaragón y Vitalinux.	Descargas
 
-### pp4mnk DNS Rotator
-A DNS utility for EasyOS.
+7. Otros proyectos localizados en SourceForge
+Además de los 17 anteriores, he localizado estos proyectos adicionales:
+Proyecto	Descripción	Enlace
+Set_Backlight_pet	Control del brillo con detección automática del dispositivo de retroiluminación. Versión mejorada por pp4mnk a partir del trabajo de ozsouth.	Descargas
+EasyOS One Click Installer	Instalador orientado a simplificar la instalación de EasyOS.	Descargas
+Vitaledu_launcher	Lanzador de aplicaciones para entornos educativos Vitalinux.	Descargas
+pp4mnk-blackfire-optimizer	Optimización de memoria, procesador, almacenamiento SSD, red y capacidad de respuesta del escritorio Linux.	Descargas
 
-[Project and downloads](https://sourceforge.net/projects/pp4mnk-dns-rotator/)
+Resumen del catálogo
+21 proyectos localizados
+Distribuciones Linux
 
-### pp4mnk FFmpeg
-A lightweight GTK/YAD graphical front end for FFmpeg.
+4 Herramientas para EasyOS
 
-[Project and downloads](https://sourceforge.net/projects/pp4mnk-ffmpeg/)
+5 Rendimiento y optimización
 
-### Firefox Preload
-My Firefox preload project.
+5 Internet y conectividad
 
-[Project and downloads](https://sourceforge.net/projects/firefox-preload/)
+2 Escritorio y multimedia
 
-### JWM Autorise
-An automatic window-raising utility for JWM in EasyOS.
+3Educación y gestión
 
-[Project and downloads](https://sourceforge.net/projects/jwm-autorise/)](https://archive.org/details/@puppyuser)
+ Enlaces oficiales PP4MNK
 
-This is a selected list. Visit my
-[SourceForge profile](https://sourceforge.net/u/pp4mnk/profile)
-for more associated projects.
+- SourceForge: https://sourceforge.net/u/pp4mnk/profile
+- GitHub: https://github.com/pp4mnk
+- Blog: https://easyosinstall.wordpress.com/
+- X / Twitter: https://x.com/pp4mnk_style
+- LinkedIn: https://www.linkedin.com/in/pp4mnk/
+- Instagram: https://www.instagram.com/pp4mnkt3am/
 
-## Internet Archive — puppyuser
+PP4MNK – Linux Innovation, Performance & Open Source Software
 
-My Internet Archive account uses the name **puppyuser**, rather than
-pp4mnk. Visit this profile to browse my uploads and archived resources:
-
-https://archive.org/details/@puppyuser
-
-The connection between **pp4mnk** and **puppyuser** is stated here
-to help readers find my work across platforms.
-
-## Finding downloads and documentation
-
-Some resources are hosted outside GitHub. Follow the project links
-above and check their descriptions, documentation and available files
-for version information and requirements.
-
-## Researching pp4mnk
-
-For a broader picture of my work, consult:
-
-- The repositories available on this GitHub profile.
-- My SourceForge profile and its individual project pages.
-- My Internet Archive uploads under the username puppyuser.
-- My WordPress articles and YouTube demonstrations.
+Making Linux faster, easier and more accessible.
 
 GitHub alone does not contain everything I publish.
