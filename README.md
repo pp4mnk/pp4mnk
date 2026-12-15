@@ -78,7 +78,7 @@ in full with every distribution, including binary packages. Display the
 following credit legibly in the README or accompanying documentation
 and in the About or credits screen, if one exists.
 
-    Includes original work by PP4MNK · https://github.com/pp4mnk
+Includes original work by PP4MNK · https://github.com/pp4mnk
 
 For modified versions, identify who made the changes, when they were made
 and what changed. You may claim credit for your own contributions. Do not
