@@ -108,10 +108,7 @@ confidential information publicly.
 ## Selected projects on SourceForge  
 
 PP4MNK – Software Projects & Downloads
-He revisado directamente tu perfil oficial de SourceForge para corregir el catálogo anterior, respetando los nombres oficiales de los proyectos y sus enlaces correspondientes.
 
-La página consultada muestra 17 proyectos en el apartado Projects, que he organizado por categorías para facilitar su consulta. 
-sourceforge.net
 
 1. Distribuciones GNU/Linux
 Proyecto	Descripción	Enlace
