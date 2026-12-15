@@ -277,63 +277,88 @@ YOU OR THIRD PARTIES OR A FAILURE OF THE PROGRAM TO OPERATE WITH ANY OTHER
 PROGRAMS), EVEN IF SUCH HOLDER OR OTHER PARTY HAS BEEN ADVISED OF THE
 POSSIBILITY OF SUCH DAMAGES.
 
-                     END OF TERMS AND CONDITIONS
+                    
 
-            How to Apply These Terms to Your New Programs
 
-  If you develop a new program, and you want it to be of the greatest
-possible use to the public, the best way to achieve this is to make it
-free software which everyone can redistribute and change under these terms.
+# PP4MNK Non-Commercial License 1.0
+Copyright © 2026 PP4MNK
+https://github.com/pp4mnk
 
-  To do so, attach the following notices to the program.  It is safest
-to attach them to the start of each source file to most effectively
-convey the exclusion of warranty; and each file should have at least
-the "copyright" line and a pointer to where the full notice is found.
+1. Scope and previous releases
 
-    <one line to give the program's name and a brief idea of what it does.>
-    Copyright (C) <year>  <name of author>
+This license covers original source code, executables and documentation
+owned by PP4MNK and expressly released under these terms (the Software).
+All rights not expressly granted are reserved.
 
-    This program is free software; you can redistribute it and/or modify
-    it under the terms of the GNU General Public License as published by
-    the Free Software Foundation; either version 2 of the License, or
-    (at your option) any later version.
+Earlier releases remain under their original licenses. This license does
+not revoke or restrict permissions already granted under other licenses.
+Third-party components retain their respective licenses. Nothing here
+limits rights that applicable law does not allow the parties to waive.
 
-    This program is distributed in the hope that it will be useful,
-    but WITHOUT ANY WARRANTY; without even the implied warranty of
-    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-    GNU General Public License for more details.
+2. Free non-commercial use
 
-    You should have received a copy of the GNU General Public License along
-    with this program; if not, write to the Free Software Foundation, Inc.,
-    51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA.
+PP4MNK grants you a worldwide, non-exclusive, royalty-free license to run,
+study, copy, modify and distribute the Software, with or without changes,
+solely for non-commercial purposes and subject to these terms. You may
+distribute copies only free of charge under this license.
 
-Also add information on how to contact you by electronic and paper mail.
+Permitted uses include personal use, public education and non-commercial
+community projects. A public school teacher's ordinary salary alone does
+not make classroom use commercial.
 
-If the program is interactive, make it output a short notice like this
-when it starts in an interactive mode:
+3. Commercial use requires a separate paid agreement
 
-    Gnomovision version 69, Copyright (C) year name of author
-    Gnomovision comes with ABSOLUTELY NO WARRANTY; for details type `show w'.
-    This is free software, and you are welcome to redistribute it
-    under certain conditions; type `show c' for details.
+Commercial use includes use in the business activities of a for-profit
+company or a self-employed professional, including internal use. It also
+includes any use intended to generate revenue or secure a direct or
+indirect commercial advantage, regardless of the user's legal status.
 
-The hypothetical commands `show w' and `show c' should show the appropriate
-parts of the General Public License.  Of course, the commands you use may
-be called something other than `show w' and `show c'; they could even be
-mouse-clicks or menu items--whatever suits your program.
+Examples include selling copies, incorporating the Software into a paid
+product, offering it as a commercial service, monetizing it through
+advertising, or charging for installation, customization or support that
+involves using copies of the Software. These terms also cover protected
+portions of the Software incorporated into modified versions.
 
-You should also get your employer (if you work as a programmer) or your
-school, if any, to sign a "copyright disclaimer" for the program, if
-necessary.  Here is a sample; alter the names:
+Before any commercial use, you must enter into a written agreement with
+PP4MNK identifying the Software and version, the licensee, permitted uses,
+term, territory and compensation payable to PP4MNK.
 
-  Yoyodyne, Inc., hereby disclaims all copyright interest in the program
-  `Gnomovision' (which makes passes at compilers) written by James Hacker.
+Commercial permission takes effect only after both parties have signed
+the agreement and PP4MNK has received the agreed initial payment, which
+must be greater than zero. The agreement may also require recurring fees
+or royalties. A donation, an unanswered request or attribution alone
+does not grant commercial permission.
 
-  <signature of Ty Coon>, 1 April 1989
-  Ty Coon, President of Vice
+4. Attribution and redistribution
 
-This General Public License does not permit incorporating your program into
-proprietary programs.  If your program is a subroutine library, you may
-consider it more useful to permit linking proprietary applications with the
-library.  If this is what you want to do, use the GNU Lesser General
-Public License instead of this License.
+Keep all original copyright and authorship notices. Include this license
+in full with every distribution, including binary packages. Display the
+following credit legibly in the README or accompanying documentation
+and in the About or credits screen, if one exists.
+
+    Includes original work by PP4MNK · https://github.com/pp4mnk
+
+For modified versions, identify who made the changes, when they were made
+and what changed. You may claim credit for your own contributions. Do not
+present a modified version as an official release or imply endorsement
+by PP4MNK without permission.
+
+Distribute the Software and its adaptations under these same terms,
+preserving the independent licenses of third-party components.
+
+5. Termination and warranty
+
+If you breach these terms, your permission under this license ends and
+you must stop all uses that depend on it. Recipients who comply with
+this license retain their permissions.
+
+The Software is provided as is, without any warranty of fitness for a
+particular purpose or error-free operation. Warranties and liability
+are excluded only to the extent permitted by applicable law.
+
+6. Commercial licensing enquiries
+
+Contact PP4MNK through https://github.com/pp4mnk or open an issue in the
+original repository to request a private contact channel. Do not post
+confidential information publicly.
+
