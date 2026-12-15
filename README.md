@@ -21,11 +21,12 @@ Both accounts are mine.
 | YouTube | [pp4mnk EasyOS](https://www.youtube.com/@pp4mnkeasyos) | Videos and demonstrations |
 | WordPress | [EasyOS Install](https://easyosinstall.wordpress.com/) | Articles, guides and project information |
 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 # PP4MNK Non-Commercial License 1.0
 ## Copyright © 2026 PP4MNK  ### https://github.com/pp4mnk
 
-#### 1. Scope and previous releases
+### 1. Scope and previous releases
 
 This license covers original source code, executables and documentation
 owned by PP4MNK and expressly released under these terms (the Software).
@@ -36,7 +37,7 @@ not revoke or restrict permissions already granted under other licenses.
 Third-party components retain their respective licenses. Nothing here
 limits rights that applicable law does not allow the parties to waive.
 
-#### 2. Free non-commercial use
+### 2. Free non-commercial use
 
 PP4MNK grants you a worldwide, non-exclusive, royalty-free license to run,
 study, copy, modify and distribute the Software, with or without changes,
@@ -47,7 +48,7 @@ Permitted uses include personal use, public education and non-commercial
 community projects. A public school teacher's ordinary salary alone does
 not make classroom use commercial.
 
-#### 3. Commercial use requires a separate paid agreement
+### 3. Commercial use requires a separate paid agreement
 
 Commercial use includes use in the business activities of a for-profit
 company or a self-employed professional, including internal use. It also
@@ -70,7 +71,7 @@ must be greater than zero. The agreement may also require recurring fees
 or royalties. A donation, an unanswered request or attribution alone
 does not grant commercial permission.
 
-#### 4. Attribution and redistribution
+### 4. Attribution and redistribution
 
 Keep all original copyright and authorship notices. Include this license
 in full with every distribution, including binary packages. Display the
@@ -97,7 +98,7 @@ The Software is provided as is, without any warranty of fitness for a
 particular purpose or error-free operation. Warranties and liability
 are excluded only to the extent permitted by applicable law.
 
-6. Commercial licensing enquiries
+### 6. Commercial licensing enquiries
 
 Contact PP4MNK through https://github.com/pp4mnk or open an issue in the
 original repository to request a private contact channel. Do not post
