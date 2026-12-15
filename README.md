@@ -22,9 +22,9 @@ Both accounts are mine.
 | WordPress | [EasyOS Install](https://easyosinstall.wordpress.com/) | Articles, guides and project information |
 
 
-#PP4MNK Non-Commercial License 1.0
-##Copyright © 2026 PP4MNK
-###https://github.com/pp4mnk
+# PP4MNK Non-Commercial License 1.0
+## Copyright © 2026 PP4MNK
+### https://github.com/pp4mnk
 
 1. Scope and previous releases
 
