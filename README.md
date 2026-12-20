@@ -19,6 +19,9 @@ Both accounts are mine.
 | SourceForge | [pp4mnk](https://sourceforge.net/u/pp4mnk/profile) | Projects, utilities and downloads |
 | Internet Archive | [puppyuser](https://archive.org/details/@puppyuser) | My uploads and archived resources |
 | YouTube | [pp4mnk EasyOS](https://www.youtube.com/@pp4mnkeasyos) | Videos and demonstrations |
+| WordPress | [XFCE_FUSILLI](https://puppyxfcefusilli.wordpress.com/) | Articles, guides and project information |
+
+
 | WordPress | [EasyOS Install](https://easyosinstall.wordpress.com/) | Articles, guides and project information |
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
