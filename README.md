@@ -15,16 +15,48 @@ GitHub repositories.
 
 ## My profiles and resources
 
-I use **pp4mnk** on SourceForge and **puppyuser** on Internet Archive.
-Both accounts are mine.
+## 🌐 The PP4MNK Open Source Ecosystem
 
-| Platform | Account or website | Resources |
-| --- | --- | --- |
-| SourceForge | [pp4mnk](https://sourceforge.net/u/pp4mnk/profile) | Projects, utilities and downloads |
-| Internet Archive | [puppyuser](https://archive.org/details/@puppyuser) | My uploads and archived resources |
-| YouTube | [pp4mnk EasyOS](https://www.youtube.com/@pp4mnkeasyos) | Videos and demonstrations |
-| HOMEPAGE | [XFCE_FUSILLI](https://puppyxfcefusilli.wordpress.com/) | Resources, Articles, .pets, .debs... |
-| WordPress | [EasyOS Install](https://easyosinstall.wordpress.com/) | Articles, guides and project information |
+**One developer. Multiple platforms. One passion.**
+
+Making technology better, faster and more accessible.
+
+[![GitHub](https://img.shields.io/badge/GitHub-PP4MNK-181717?style=for-the-badge&logo=github)](https://github.com/pp4mnk)
+[![SourceForge](https://img.shields.io/badge/SourceForge-Downloads-FF6600?style=for-the-badge&logo=sourceforge&logoColor=white)](https://sourceforge.net/u/pp4mnk/profile/)
+[![Internet Archive](https://img.shields.io/badge/Internet_Archive-PuppyUser-333333?style=for-the-badge&logo=internetarchive)](https://archive.org/details/@puppyuser)
+[![YouTube](https://img.shields.io/badge/YouTube-Watch-FF0000?style=for-the-badge&logo=youtube)](https://www.youtube.com/@pp4mnkeasyos)
+[![Website](https://img.shields.io/badge/Website-XFCE_FUSILLI-0078D4?style=for-the-badge&logo=wordpress)](https://puppyxfcefusilli.wordpress.com/)
+
+| Platform | Discover my work |
+| :--- | :--- |
+| 💻 **GitHub** | Source code, innovative tools and open-source development. |
+| 📦 **SourceForge** | Software releases, Linux distributions and applications. |
+| 🏛️ **Internet Archive** | ISO images, software preservation and archived releases. |
+| 🎬 **YouTube** | Live demonstrations, tutorials and Linux in action. |
+| 🌍 **Official Website** | XFCE FUSILLI, articles, guides, PET and DEB packages. |
+
+---
+
+## 🤝 Support Independent Development
+
+If you find my projects useful:
+
+- ⭐ Star my repositories.
+- 👤 Follow me on GitHub.
+- 🐛 Report bugs and suggest improvements.
+- 📢 Share my projects with the Linux community.
+
+Every star, follow and contribution helps independent
+open-source development grow.
+
+**Created by Ibáñez Hinojosa — PP4MNK**
+
+*Teacher by profession. Developer by passion.
+Open source by conviction.*
+
+### Old Hardware. New Possibilities.
+
+**Less Bloat. More Power. Total Freedom.**
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 ## ⚖️ LICENSE
