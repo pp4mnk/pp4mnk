@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./banner.png" alt="PP4MNK - Old Hardware. New Possibilities." width="100%">
+</p>
+
 # pp4mnk — EasyOS & Puppy Linux
 
 Welcome! I share tools, scripts, customizations, guides and resources
